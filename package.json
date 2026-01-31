@@ -1,0 +1,14 @@
+{
+  "name": "scrap-epic-endpoints",
+  "version": "1.0.0",
+  "description": "Scrape Epic FHIR endpoints using Playwright",
+  "main": "scraper.js",
+  "type": "module",
+  "scripts": {
+    "scrape": "node scraper.js",
+    "scrape:headed": "HEADLESS=false node scraper.js"
+  },
+  "dependencies": {
+    "playwright": "^1.58.1"
+  }
+}
